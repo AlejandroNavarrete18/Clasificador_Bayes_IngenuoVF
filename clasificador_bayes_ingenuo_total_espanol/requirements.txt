@@ -1,0 +1,2 @@
+# No se requieren librerías externas.
+# Proyecto probado con Python 3.10+ usando solo biblioteca estándar.
